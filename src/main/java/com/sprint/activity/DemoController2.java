@@ -6,9 +6,9 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class DemoController2 {
 
-    @GetMapping("/demo2")
+    @GetMapping("/demoParjanya")
     public String demo(){
-        return "Hello World";
+        return "Hello World!! I am Parjanya Mukherjee";
     }
 
 }
